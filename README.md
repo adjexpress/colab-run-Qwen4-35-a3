@@ -1,8 +1,8 @@
 # colab-run-llm
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fancazista/colab-run-llm/blob/main/notebooks/colab_serve.ipynb)
-[![Tests](https://github.com/Fancazista/colab-run-llm/actions/workflows/test.yml/badge.svg)](https://github.com/Fancazista/colab-run-llm/actions/workflows/test.yml)
-[![GitHub stars](https://img.shields.io/github/stars/Fancazista/colab-run-llm?style=social)](https://github.com/Fancazista/colab-run-llm)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/adjexpress/colab-run-Qwen4-35-a3/blob/main/notebooks/colab_serve.ipynb)
+[![Tests](https://github.com/adjexpress/colab-run-Qwen4-35-a3/actions/workflows/test.yml/badge.svg)](https://github.com/adjexpress/colab-run-Qwen4-35-a3/actions/workflows/test.yml)
+[![GitHub stars](https://img.shields.io/github/stars/adjexpress/colab-run-Qwen4-35-a3?style=social)](https://github.com/adjexpress/colab-run-Qwen4-35-a3)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
@@ -58,14 +58,14 @@ uv run scripts/bench_colab.py --profile unsloth/medgemma-2-e4b-it --gpu T4 --eng
 
 ```bash
 # macOS / Linux (no clone needed)
-curl -fsSL https://raw.githubusercontent.com/Fancazista/colab-run-llm/main/scripts/connect.sh | bash -s -- \
+curl -fsSL https://raw.githubusercontent.com/adjexpress/colab-run-Qwen4-35-a3/main/scripts/connect.sh | bash -s -- \
   --url "https://<your-tunnel>.trycloudflare.com" \
   --api-key "<YOUR_SESSION_API_KEY>"
 ```
 
 ```powershell
 # Windows PowerShell (no clone needed)
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/Fancazista/colab-run-llm/main/scripts/connect.ps1))) `
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/adjexpress/colab-run-Qwen4-35-a3/main/scripts/connect.ps1))) `
   --url "https://<your-tunnel>.trycloudflare.com" `
   --api-key "<YOUR_SESSION_API_KEY>"
 ```
